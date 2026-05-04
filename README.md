@@ -34,7 +34,6 @@ The MLP uses a manual epoch loop with `warm_start=True` to track the training lo
 - False Negative Rate (FNR)
 - F1 Score
 - ROC-AUC
-> Fill in values from the notebook outputs after running.
 
 **XGBoost** achieves the best recall and F1, making it the recommended model for deployment despite a slightly lower precision (more false alarms on legitimate sites).
 
